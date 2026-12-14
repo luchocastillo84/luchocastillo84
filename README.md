@@ -8,7 +8,7 @@ I combine applied econometrics, bibliometrics and firm-level data to study how d
 - **Technographics**: measuring firms' digital technology adoption, with a pilot on foreign ownership and digital technology in Colombia. *Work in progress.*
 
 ### 🛠️ Tools
-`R` · `Python` · `Tableau` · `bibliometrix` · `Git` · `Power BI`
+`R` · `Tableau` · `bibliometrix` · `Git` · `Power BI`
 
 ### 🤝 Open to
 - Collaborations on labour economics, innovation and technology diffusion, and research synthesis
